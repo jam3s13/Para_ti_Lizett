@@ -2,16 +2,16 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Hay algo para ti 🌹</title>
+<title>Hay algo para ti 🎁</title>
 <meta name="description" content="Toca para abrir una sorpresa hecha de partículas.">
 <!-- Vista previa al compartir el link (WhatsApp, Telegram, Facebook...). Cambia TU_USUARIO y TU_REPO si renombras el repositorio. -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Hay algo para ti 🌹">
+<meta property="og:title" content="Hay algo para ti 🎁">
 <meta property="og:description" content="Toca para abrir una sorpresa hecha de partículas.">
-<meta property="og:image" content="https://jam3s13.github.io/rosa-proyecto/preview.jpg">
+<meta property="og:image" content="https://jam3s13.github.io/Para_ti_Lizett/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://jam3s13.github.io/rosa-proyecto/">
+<meta property="og:url" content="https://jam3s13.github.io/Para_ti_Lizett/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050003">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B9%3C/text%3E%3C/svg%3E">
@@ -43,9 +43,9 @@ button{padding:12px 34px;border-radius:24px;border:1px solid var(--red);backgrou
 </head>
 <body>
 <div id="gate"><div class="card">
-<div style="font-size:44px">🎁</div>
-<h1>Hay un pequeño regalo para ti</h1>
-<p>Escribe la fecha en que le diste luz a este mundo ⭐<br>No olvides subir volumen 🎧</p>
+<div style="font-size:44px">🥰</div>
+<h1>Un regalito especial</h1>
+<p>Ingresa la fecha en que el mundo se llenó de luz con tu llegada.<br><br>(No olvides subir el volumen 🎧)</p>
 <div class="row"><input id="d" type="number" inputmode="numeric" placeholder="Día" min="1" max="31"><input id="m" type="number" inputmode="numeric" placeholder="Mes" min="1" max="12"></div>
 <button id="go">Abrir</button>
 <div id="err"></div>
@@ -65,8 +65,8 @@ button{padding:12px 34px;border-radius:24px;border:1px solid var(--red);backgrou
 const CFG={
   dia:9, mes:7,                 // CLAVE: día y mes que debe escribir la persona
   para:"Para ti",                // NOMBRE / encabezado (ej: "Para María")
-  mensaje:"Cada pétalo de esta rosa guarda algo de lo que siento por ti.",  // TEXTO principal
-  firma:"Con cariño",            // firma final (ej: "Con amor, Carlos")
+  mensaje:"Una rosa eterna, tan intensa como tu belleza. Solo tú con tus recuerdos, podrás mantenerla viva.",  // TEXTO principal
+  firma:"Con mucho cariño",            // firma final (ej: "Con amor, Carlos")
   musica:"musica.mp3",                     // "" = música suave generada por código; o el nombre de tu archivo, ej: "musica.mp3"
   colorFollaje:"#1faa4b",             // color del TALLO y las HOJAS. null = rojo original; ej: "#1faa4b" (verde)
   colorFlor:null,                // color de la FLOR. null = rojo original; ej: "#ff4fa0" (rosa)
@@ -77,22 +77,22 @@ const CFG={
   grosorCorazon:1.3,               // grosor (volumen) del corazón: 0.7 más plano, 1.3 más inflado
   giroAutomatico:true,           // true = gira sola despacio; false = se queda quieta hasta que la muevas
   esperaGiro:0.2,                  // segundos que espera, ya formada la rosa, antes de empezar a girar sola
-  velocidadGiro:7,             // velocidad del giro automático (0.3 = lento, 1.5 = rápido)
+  velocidadGiro:1.9,             // velocidad del giro automático (0.3 = lento, 1.5 = rápido)
   soplarAlTocar:true,            // true = al tocar la rosa se dispersan las partículas; false = la rosa no se altera
   petalosCaen:true,              // pétalos que caen despacio alrededor de la rosa
   cantidadPetalos:26,            // cuántos pétalos a la vez (en celular se usan menos)
   chispasAlTocar:true,           // chispas de luz que siguen el dedo o el mouse (no alteran la rosa)
   // --- Ciclo de figuras: las partículas se desordenan y forman la siguiente figura ---
   ciclo:true,                    // true = cambia de figura solo; false = se queda en la primera
-  figuras:["rosa","corazon","nombre"],  // orden del ciclo. Puedes quitar o reordenar (ej: ["corazon","nombre"])
-  duracionFigura:10,             // segundos que se queda cada figura formada
-  duracionTransicion:3,          // segundos que tardan en desordenarse y formar la siguiente
+  figuras:["rosa","nombre"],  // orden del ciclo. Puedes quitar o reordenar (ej: ["corazon","nombre"])
+  duracionFigura:20,             // segundos que se queda cada figura formada
+  duracionTransicion:5,          // segundos que tardan en desordenarse y formar la siguiente
   nombre:"Lizett",               // NOMBRE que se forma con partículas (letra cursiva)
   escrituraNombre:true,          // true = el nombre se ESCRIBE de izquierda a derecha; false = se forma de golpe
-  duracionEscritura:4,           // segundos que tarda en escribirse el nombre (menos = más rápido, más = más lento)
+  duracionEscritura:5,           // segundos que tarda en escribirse el nombre (menos = más rápido, más = más lento)
   nombreSinGiro:true,            // true = mientras está el nombre la cámara no gira sola
   mensajeCorazon:"Mi corazón late por ti.",              // frase mientras se ve el corazón
-  mensajeNombre:"Este nombre lo escribo con cariño.",    // frase mientras se ve el nombre
+  mensajeNombre:"Feliz Navidad. Deseo de corazón que todas tus metas se hagan realidad en este nuevo año.",    // frase mientras se ve el nombre
   colorCorazon:null,             // null = rojo original; ej: "#ff4fa0"
   colorNombre:null               // null = rojo original; ej: "#ff7a90"
 };
@@ -430,7 +430,7 @@ function open(){
 }
 $('go').onclick=()=>{
   if(+$('d').value===CFG.dia&&+$('m').value===CFG.mes)open();
-  else{const c=document.querySelector('.card');c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');$('err').textContent='Esa no es la fecha… inténtalo otra vez 🌹';}
+  else{const c=document.querySelector('.card');c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');$('err').textContent='Esa no es la fecha… inténtalo otra vez 😛';}
 };
 ['d','m'].forEach(i=>$(i).addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click();}));
 </script>
